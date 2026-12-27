@@ -1,0 +1,2 @@
+-keep class com.retrobeats.app.data.radio.** { *; }
+-keep class androidx.media3.** { *; }
